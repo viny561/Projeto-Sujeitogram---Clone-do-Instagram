@@ -86,3 +86,10 @@ input[type="password"]:focus, input[type="text"]:focus {
     outline: 0;
     border: 1px solid #A1A1A1;
 }
+
+input [type="submit"] {
+    width: 320px;
+    margin-top: 10px;
+    height: 30px;
+    border: 0;
+}
