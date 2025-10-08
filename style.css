@@ -155,3 +155,57 @@ footer a {
     padding-left: 20px;
     display: inline-block;
 }
+
+/* Página signup */
+#container-signup {
+    margin: 0 auto;
+    min-height: 100%;
+    max-width: 400px;
+    display: flex;
+    align-items: center;
+}
+
+.message {
+    margin: 10px 70px;
+}
+
+.message span {
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 20px;
+    color: #8E8E8E;
+}
+
+.cta-button {
+    width: 320px;
+    margin: 10px 0;
+    height: 30px;
+    background-color: #3C96ED;
+    color: #FFFFFF;
+    border: 0;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.divisor-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.line {
+    height: 1px;
+    background-color: #E6E6E6;
+    width: 35%;
+}
+
+.divisor-tag {
+    font-weight: bold;
+    margin: 0 3%;
+    color: #8E8E8E;
+    user-select: none;
+}
